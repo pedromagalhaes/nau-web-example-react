@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  font: 1rem/1.6 system-ui;
+  background: #f7f6ef;
+  color: #173d35;
+}
+main {
+  max-width: 32rem;
+  margin: 8vh auto;
+  padding: 1.5rem;
+}
+input,
+button {
+  font: inherit;
+  border: 1px solid;
+  border-radius: 0.4rem;
+  padding: 0.6rem 1rem;
+}
+input {
+  width: 100%;
+  margin-top: 0.4rem;
+  color: inherit;
+}
+button {
+  background: #173d35;
+  color: white;
+  cursor: pointer;
+}
+ul {
+  padding: 0;
+  list-style: none;
+}
+li {
+  padding: 1rem 0;
+  border-bottom: 1px solid #becbc4;
+}
