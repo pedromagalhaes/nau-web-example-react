@@ -13,6 +13,7 @@ export default function App() {
       <input
         id="search"
         type="search"
+        placeholder="Try Ink pen"
         value={query}
         onChange={(event) => setQuery(event.target.value)}
       />
